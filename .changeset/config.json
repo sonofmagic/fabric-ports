@@ -3,7 +3,7 @@
   "changelog": [
     "@changesets/changelog-github",
     {
-      "repo": "sonofmagic/vue-fabric-fiber"
+      "repo": "icelib/vue-fabric-fiber"
     }
   ],
   "commit": false,

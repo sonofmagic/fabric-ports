@@ -19,7 +19,7 @@ For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributors
 
-Thanks to [all contributors](https://github.com/sonofmagic/vue-fabric-fiber/graphs/contributors)!
+Thanks to [all contributors](https://github.com/icelib/vue-fabric-fiber/graphs/contributors)!
 
 ## Authors
 

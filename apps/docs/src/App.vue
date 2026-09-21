@@ -120,7 +120,7 @@ usePageSeo()
           <div class="hidden items-center gap-2 lg:flex">
             <a
               class="inline-flex items-center gap-2 rounded-xl border border-panel bg-panel px-3 py-2 text-xs font-medium text-secondary transition hover:border-panel-strong hover:text-primary"
-              href="https://github.com/sonofmagic/vue-fabric-fiber"
+              href="https://github.com/icelib/vue-fabric-fiber"
               rel="noreferrer"
               target="_blank"
             >
@@ -206,7 +206,7 @@ usePageSeo()
             </RouterLink>
             <a
               class="rounded-lg px-3 py-2 text-muted transition hover:bg-panel hover:text-primary"
-              href="https://github.com/sonofmagic/vue-fabric-fiber"
+              href="https://github.com/icelib/vue-fabric-fiber"
               rel="noreferrer"
               target="_blank"
               @click="closeMobileNav"

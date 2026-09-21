@@ -8,11 +8,11 @@
   "homepage": "https://fabric.icebreaker.top",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sonofmagic/vue-fabric-fiber.git",
+    "url": "git+https://github.com/icelib/vue-fabric-fiber.git",
     "directory": "packages/vue-fabric-fiber"
   },
   "bugs": {
-    "url": "https://github.com/sonofmagic/vue-fabric-fiber/issues"
+    "url": "https://github.com/icelib/vue-fabric-fiber/issues"
   },
   "keywords": [
     "vue",
